@@ -1,0 +1,12 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Data (downloaded by src/download_data.py, too large for git)
+data/raw/*
+!data/raw/.gitkeep
+data/*.db
+
+# Jupyter
+.ipynb_checkpoints/
