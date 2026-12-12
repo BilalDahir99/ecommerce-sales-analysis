@@ -11,7 +11,7 @@ SQL and Python analysis of ~100k real orders from [Olist](https://www.kaggle.com
 | Does late delivery hurt reviews? | **Yes, strongly.** Late orders: avg score **2.57**, **54%** bad reviews (1–2★). On-time orders: **4.29**, only **9.2%** bad. |
 | Do customers come back? | Only **3.0%** of 93k customers made a second order, so retention is the main growth opportunity. |
 | Top categories by revenue | Health & beauty (R$1.23M), watches & gifts (R$1.17M), bed/bath/table (R$1.02M) |
-| Where are the customers? | São Paulo state makes up **~37%** of revenue; shipping costs 14% of the item price in SP vs ~18–20% elsewhere. |
+| Where are the customers? | São Paulo state makes up **38%** of revenue; shipping costs 14% of the item price in SP vs ~18–20% elsewhere. |
 
 ## Tech stack
 Python · pandas · SQLite · SQL (CTEs, joins, aggregations) · matplotlib / seaborn
