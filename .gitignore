@@ -10,3 +10,6 @@ data/*.db
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Derived data (rebuilt by the notebooks)
+data/processed/
